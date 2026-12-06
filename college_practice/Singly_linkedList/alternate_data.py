@@ -19,8 +19,8 @@ class Linkedlist:
         while temp.next:
            print(temp.data)
            temp=temp.next.next
-        if temp:
-            print(temp.data)
+        # if temp:
+        #     print(temp.data)
         
             
 list=Linkedlist()
